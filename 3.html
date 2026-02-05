@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html class="light" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#3c3cf6",
+                        "background-light": "#f5f5f8",
+                        "background-dark": "#101022",
+                    },
+                    fontFamily: {
+                        "display": ["Cairo", "Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.1);
+        }
+        .dark .glass-card {
+            background: rgba(16, 16, 34, 0.8);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .shadow-3d {
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04), inset 0 -2px 4px rgba(0,0,0,0.1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#0d0d1c] dark:text-white transition-colors duration-300">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden pb-20">
+<!-- TopAppBar -->
+<div class="flex items-center px-4 pt-6 pb-2 justify-between sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+<a href="index.html" class="text-[#0d0d1c] dark:text-white flex size-10 shrink-0 items-center justify-center rounded-full bg-white dark:bg-gray-800 shadow-sm">
+<span class="material-symbols-outlined">arrow_forward</span>
+</a>
+<h2 class="text-lg font-bold leading-tight tracking-tight flex-1 text-center">ملف العميل</h2>
+<div class="flex w-10 items-center justify-end">
+<button class="flex items-center justify-center rounded-full size-10 bg-white dark:bg-gray-800 shadow-sm text-primary">
+<span class="material-symbols-outlined">edit</span>
+</button>
+</div>
+</div>
+<!-- Profile Section -->
+<div class="flex p-4 mt-2">
+<div class="flex w-full flex-col gap-4 items-center">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full min-h-28 w-28 border-4 border-white dark:border-gray-800 shadow-xl" data-alt="صورة شخصية للعميل أحمد علي محمد" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBKlhWW5JGec-U4ysXMdj1VjFvXvP3sJEL4y5MqKlwpExrRy3gtjF-m_ZrTWpYfpuc10fU9ftHDbt1wgUHtWrKNhcGmL_QwUwhClm6-B24pbFLKRxTvE9BuVKv49ZFgkV8PLXN_9-qEzYCKiSTzuFsLepY52co7A7wZFnlY-cHRs6Ci1UCPYCnuZBpRYUbW0yCttyuIOWBzIN5-_xl_-uITfowdWPBWBM-1HnViT0AWzi8q14wU0Q2i18IKif7YVazQLHBZh3YTFZI");'>
+</div>
+<div class="absolute bottom-0 right-0 bg-green-500 border-2 border-white dark:border-gray-800 size-6 rounded-full"></div>
+</div>
+<div class="flex flex-col items-center justify-center">
+<p class="text-[22px] font-bold leading-tight text-center">أحمد علي محمد</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-sm text-primary">call</span>
+<p class="text-primary dark:text-primary/80 text-sm font-semibold tracking-wide" dir="ltr">+964 770 123 4567</p>
+</div>
+<p class="text-gray-500 dark:text-gray-400 text-sm mt-1">بغداد، الكرادة، ساحة التحريات</p>
+</div>
+</div>
+</div>
+<!-- 3D Summary Cards Grid -->
+<div class="grid grid-cols-2 gap-4 p-4">
+<div class="col-span-2 bg-gradient-to-br from-primary to-blue-700 p-5 rounded-xl shadow-3d text-white flex flex-col justify-between h-32">
+<div class="flex justify-between items-start">
+<p class="text-white/80 text-sm font-medium">إجمالي مبلغ القروض</p>
+<span class="material-symbols-outlined text-white/50">account_balance_wallet</span>
+</div>
+<div>
+<p class="text-2xl font-bold">1,450,000</p>
+<p class="text-xs text-white/70">دينار عراقي</p>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-800 p-4 rounded-xl shadow-3d flex flex-col gap-2 border border-gray-100 dark:border-gray-700">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">pending_actions</span>
+<p class="text-gray-500 dark:text-gray-400 text-xs font-bold">المبلغ المتبقي</p>
+</div>
+<p class="text-lg font-bold">450,000 د.ع</p>
+<div class="w-full bg-gray-100 dark:bg-gray-700 h-1.5 rounded-full mt-1 overflow-hidden">
+<div class="bg-primary h-full w-[65%]"></div>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-800 p-4 rounded-xl shadow-3d flex flex-col gap-2 border border-gray-100 dark:border-gray-700">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-red-500 text-xl">error_outline</span>
+<p class="text-gray-500 dark:text-gray-400 text-xs font-bold">حالة التأخير</p>
+</div>
+<p class="text-lg font-bold text-red-500">لا يوجد تأخير</p>
+<p class="text-[10px] text-green-500 font-bold">ملتزم بالدفع</p>
+</div>
+</div>
+<!-- Tabbed View -->
+<div class="mt-4">
+<div class="flex border-b border-gray-200 dark:border-gray-800 px-4 justify-between sticky top-[72px] bg-background-light dark:bg-background-dark z-40">
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-gray-400 pb-3 pt-4 flex-1" href="#">
+<p class="text-sm font-bold">المستندات</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-gray-400 pb-3 pt-4 flex-1" href="#">
+<p class="text-sm font-bold">سجل الدفعات</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-primary text-primary pb-3 pt-4 flex-1" href="#">
+<p class="text-sm font-bold">العقود</p>
+</a>
+</div>
+<!-- Contracts Content -->
+<div class="p-4 flex flex-col gap-4">
+<!-- Active Contract -->
+<div class="flex items-center gap-4 bg-white dark:bg-gray-800 p-4 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-12">
+<span class="material-symbols-outlined">description</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-bold leading-normal">عقد رقم #8823</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs">آيفون 15 برو ماكس - 256 جيجابايت</p>
+</div>
+</div>
+<div class="shrink-0">
+<span class="bg-green-100 text-green-600 dark:bg-green-900/30 dark:text-green-400 px-3 py-1 rounded-full text-xs font-bold">نشط</span>
+</div>
+</div>
+<!-- Finished Contract -->
+<div class="flex items-center gap-4 bg-white dark:bg-gray-800 p-4 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700 justify-between opacity-75">
+<div class="flex items-center gap-4">
+<div class="text-gray-400 flex items-center justify-center rounded-lg bg-gray-100 dark:bg-gray-700 shrink-0 size-12">
+<span class="material-symbols-outlined">verified</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-bold leading-normal">عقد رقم #7412</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs">سامسونج S23 ألترا</p>
+</div>
+</div>
+<div class="shrink-0">
+<span class="bg-gray-100 text-gray-500 dark:bg-gray-700 dark:text-gray-400 px-3 py-1 rounded-full text-xs font-bold">مكتمل</span>
+</div>
+</div>
+<!-- Add New Contract Button -->
+<button class="w-full flex items-center justify-center gap-2 p-4 border-2 border-dashed border-gray-200 dark:border-gray-800 rounded-xl text-gray-400 hover:border-primary hover:text-primary transition-all">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="font-bold">إضافة عقد جديد</span>
+</button>
+</div>
+</div>
+<!-- Floating Action Button (iOS Style) -->
+<div class="fixed bottom-6 left-6 right-6 flex gap-3">
+<a href="16.html" class="flex-1 bg-primary text-white h-14 rounded-xl shadow-lg shadow-primary/30 flex items-center justify-center gap-2 font-bold">
+<span class="material-symbols-outlined">payments</span>
+                تسديد دفعة
+</a>
+<button class="size-14 bg-white dark:bg-gray-800 text-primary rounded-xl shadow-lg flex items-center justify-center border border-gray-100 dark:border-gray-700">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+
+<html class="light" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#3c3cf6",
+                        "background-light": "#f5f5f8",
+                        "background-dark": "#101022",
+                    },
+                    fontFamily: {
+                        "display": ["Cairo", "Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Cairo', sans-serif; }
+        .card-3d {
+            box-shadow: 0 10px 0px 0px rgba(0,0,0,0.05);
+            transition: transform 0.2s;
+        }
+        .card-3d-yellow {
+            box-shadow: 0 8px 0px 0px #d9a406;
+        }
+        .card-3d-white {
+            box-shadow: 0 6px 0px 0px #e2e2ed;
+        }
+        .dark .card-3d-white {
+            box-shadow: 0 6px 0px 0px #1a1a3a;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#0d0d1c] dark:text-white font-display">
+<!-- Top Navigation Bar -->
+<div class="sticky top-0 z-50 flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between">
+<div class="text-[#0d0d1c] dark:text-white flex size-12 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined">arrow_forward</span>
+</div>
+<h2 class="text-[#0d0d1c] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">المتأخرات والرسائل التلقائية</h2>
+<div class="size-12 flex items-center justify-center">
+<span class="material-symbols-outlined">settings</span>
+</div>
+</div>
+<div class="max-w-md mx-auto pb-24">
+<!-- Summary 3D Card (Yellow) -->
+<div class="p-4">
+<div class="card-3d card-3d-yellow bg-[#fbc02d] rounded-xl p-6 text-[#1a1a1a] flex flex-col gap-4 relative overflow-hidden">
+<div class="absolute -right-4 -top-4 opacity-10">
+<span class="material-symbols-outlined text-[120px]">account_balance_wallet</span>
+</div>
+<div>
+<p class="text-sm font-bold opacity-80 mb-1">إجمالي المبلغ المتأخر</p>
+<p class="text-3xl font-black">15,400,000 د.ع</p>
+</div>
+<div class="flex items-center gap-2 bg-black/10 self-start px-3 py-1 rounded-full">
+<span class="material-symbols-outlined text-sm">groups</span>
+<p class="text-sm font-bold">45 عميل متأخر</p>
+</div>
+</div>
+</div>
+<!-- Auto-Reminders Toggle -->
+<div class="px-4 mb-6">
+<div class="flex flex-1 flex-col items-start justify-between gap-4 rounded-xl border border-[#cecee8] dark:border-[#2a2a4a] bg-white dark:bg-[#1a1a3a] p-5 @[480px]:flex-row @[480px]:items-center card-3d-white">
+<div class="flex flex-col gap-1">
+<p class="text-[#0d0d1c] dark:text-white text-base font-bold leading-tight">التذكير التلقائي</p>
+<p class="text-[#49499c] dark:text-[#a0a0d0] text-sm font-normal">تفعيل إرسال التنبيهات الدورية تلقائياً</p>
+</div>
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-[#e7e7f4] dark:bg-[#2a2a4a] p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary">
+<div class="h-full w-[27px] rounded-full bg-white" style="box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 8px, rgba(0, 0, 0, 0.06) 0px 3px 1px;"></div>
+<input checked="" class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+<!-- Message Templates Section -->
+<div class="mb-8">
+<h2 class="text-[#0d0d1c] dark:text-white text-[20px] font-bold leading-tight px-4 pb-3">قوالب الرسائل التلقائية</h2>
+<div class="px-4">
+<div class="bg-white dark:bg-[#1a1a3a] rounded-xl border border-[#cecee8] dark:border-[#2a2a4a] overflow-hidden card-3d-white">
+<div class="flex border-b border-[#cecee8] dark:border-[#2a2a4a]">
+<button class="flex-1 flex flex-col items-center justify-center border-b-[3px] border-b-primary text-primary py-3">
+<p class="text-sm font-bold">SMS</p>
+</button>
+<button class="flex-1 flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-[#49499c] py-3">
+<p class="text-sm font-bold">WhatsApp</p>
+</button>
+</div>
+<div class="p-4">
+<label class="block text-xs font-bold text-[#49499c] mb-2">نص الرسالة</label>
+<div class="bg-background-light dark:bg-background-dark p-3 rounded-lg text-sm leading-relaxed border border-[#cecee8] dark:border-[#2a2a4a]">
+                            عزيزي [اسم_العميل]، نود تذكيركم بموعد قسطكم المتأخر بقيمة [المبلغ]. يرجى السداد لتجنب الغرامات. شكراً، عراق تكنو.
+                        </div>
+<button class="mt-3 flex items-center gap-2 text-primary font-bold text-sm">
+<span class="material-symbols-outlined text-sm">edit</span>
+                            تعديل القالب
+                        </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Overdue Customers List -->
+<div>
+<div class="flex items-center justify-between px-4 pb-4">
+<h2 class="text-[#0d0d1c] dark:text-white text-[20px] font-bold leading-tight">العملاء المتأخرين</h2>
+<div class="flex gap-2 overflow-x-auto no-scrollbar">
+<span class="bg-red-100 text-red-600 text-[10px] px-2 py-1 rounded-full font-bold whitespace-nowrap">حرجة (30+ يوم)</span>
+</div>
+</div>
+<div class="space-y-4 px-4">
+<!-- Customer Card 1: Critical -->
+<div class="bg-white dark:bg-[#1a1a3a] rounded-xl p-4 border-r-4 border-red-500 card-3d-white">
+<div class="flex justify-between items-start mb-4">
+<div class="flex gap-3">
+<div class="size-12 rounded-full bg-slate-200 flex items-center justify-center overflow-hidden">
+<img alt="Customer Profile" class="w-full h-full object-cover" data-alt="Portrait of a male customer for profile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMV7Zbxku43SQ2vc5TP4fNHLfLRn4S1_fg90Bj5owYwdtg8eNT8L-7FLRLQF1mg5NANKt6RM46vHCaXhIFyD6_SX8Hsf_yi904AlB9ZQo5NC4MqWaeFYZDd-8wa2cjDq742hvMWTSN2dVGUaXWlRYicVTovn0W_Uc5xGuOPteWA4Sg81cGPyV8PkHRyCUZgQa0kpzKI6RZW2rkWRIOwnEpselptztU7jLeuMEWqWAThsOWsLlkpRr8ri63_151kewoxhuhxDQSipw"/>
+</div>
+<div>
+<h3 class="font-bold text-sm">محمد جاسم علي</h3>
+<p class="text-xs text-[#49499c] dark:text-[#a0a0d0]">تأخير: 35 يوم</p>
+</div>
+</div>
+<div class="text-left">
+<p class="font-bold text-red-500 text-sm">750,000 د.ع</p>
+<p class="text-[10px] text-[#49499c]">المتبقي الكلي</p>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-2">
+<button class="bg-primary text-white py-2 px-1 rounded-lg text-[10px] font-bold flex flex-col items-center gap-1">
+<span class="material-symbols-outlined text-sm">send</span>
+                            تذكير
+                        </button>
+<button class="bg-[#fbc02d] text-[#1a1a1a] py-2 px-1 rounded-lg text-[10px] font-bold flex flex-col items-center gap-1">
+<span class="material-symbols-outlined text-sm">event_repeat</span>
+                            جدولة
+                        </button>
+<button class="bg-background-light dark:bg-background-dark py-2 px-1 rounded-lg text-[10px] font-bold flex flex-col items-center gap-1 border border-[#cecee8] dark:border-[#2a2a4a]">
+<span class="material-symbols-outlined text-sm">person</span>
+                            الملف
+                        </button>
+</div>
+</div>
+<!-- Customer Card 2: Moderate -->
+<div class="bg-white dark:bg-[#1a1a3a] rounded-xl p-4 border-r-4 border-orange-400 card-3d-white">
+<div class="flex justify-between items-start mb-4">
+<div class="flex gap-3">
+<div class="size-12 rounded-full bg-slate-200 flex items-center justify-center overflow-hidden">
+<img alt="Customer Profile" class="w-full h-full object-cover" data-alt="Portrait of a female customer for profile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsNyxSKGiL-DKAmH2OedfUfUxagjO283QOUahtfu-9KYD3A6fjsiqJ69djH9m-LIzbTA4db8o5uZb7qae695d9XmK7IXicyiKJ1wmbgWZMCtHbUa3OCgOrY4ow9By9NCmKv-SIduhNYzC5cDBSm7tXc26JoCCMdNWTAS-up2XOtu-jIWrJMqPSm8m2Lc5Me2Ax3Wp8mmGx5JOAAeoxEEiVD_xnkS9b7FcrGVmGOUvrgeh6q2x7mHlioJui_E7GuteighIoLJbsHwg"/>
+</div>
+<div>
+<h3 class="font-bold text-sm">سارة مكي خليل</h3>
+<p class="text-xs text-[#49499c] dark:text-[#a0a0d0]">تأخير: 12 يوم</p>
+</div>
+</div>
+<div class="text-left">
+<p class="font-bold text-orange-500 text-sm">225,000 د.ع</p>
+<p class="text-[10px] text-[#49499c]">المتبقي الكلي</p>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-2">
+<button class="bg-primary text-white py-2 px-1 rounded-lg text-[10px] font-bold flex flex-col items-center gap-1">
+<span class="material-symbols-outlined text-sm">send</span>
+                            تذكير
+                        </button>
+<button class="bg-[#fbc02d] text-[#1a1a1a] py-2 px-1 rounded-lg text-[10px] font-bold flex flex-col items-center gap-1">
+<span class="material-symbols-outlined text-sm">event_repeat</span>
+                            جدولة
+                        </button>
+<button class="bg-background-light dark:bg-background-dark py-2 px-1 rounded-lg text-[10px] font-bold flex flex-col items-center gap-1 border border-[#cecee8] dark:border-[#2a2a4a]">
+<span class="material-symbols-outlined text-sm">person</span>
+                            الملف
+                        </button>
+</div>
+</div>
+<!-- Customer Card 3: Minor -->
+<div class="bg-white dark:bg-[#1a1a3a] rounded-xl p-4 border-r-4 border-yellow-400 card-3d-white">
+<div class="flex justify-between items-start mb-4">
+<div class="flex gap-3">
+<div class="size-12 rounded-full bg-slate-200 flex items-center justify-center overflow-hidden">
+<img alt="Customer Profile" class="w-full h-full object-cover" data-alt="Portrait of a male customer for profile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzEKNfLqGY2RZOp6XOrbtQFxotByC8PP1bLGChO6Shn8wRyfsL1d0BvcYMlOHMlg6sA8nmhK4LgHcmLA0Db3dvkFZlFCWo59oRF6l1rq1qzJc3-FzHzjGgUcmuwMvN10oyI0aBfz6QIvOzYNCxG9ZWoUdpuaan6tERaYugN3KmBCyCuP99MHEU-WyeZRDuz-H5pOsWg6_x7jKvgxQrISR5cbcCgR8HkOR5ZPrvhYESycI3rhKSyHA9OUlTTfQhRGcp56kkaZC7RCU"/>
+</div>
+<div>
+<h3 class="font-bold text-sm">أحمد كريم راضي</h3>
+<p class="text-xs text-[#49499c] dark:text-[#a0a0d0]">تأخير: 3 أيام</p>
+</div>
+</div>
+<div class="text-left">
+<p class="font-bold text-yellow-600 text-sm">110,000 د.ع</p>
+<p class="text-[10px] text-[#49499c]">المتبقي الكلي</p>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-2">
+<button class="bg-primary text-white py-2 px-1 rounded-lg text-[10px] font-bold flex flex-col items-center gap-1">
+<span class="material-symbols-outlined text-sm">send</span>
+                            تذكير
+                        </button>
+<button class="bg-[#fbc02d] text-[#1a1a1a] py-2 px-1 rounded-lg text-[10px] font-bold flex flex-col items-center gap-1">
+<span class="material-symbols-outlined text-sm">event_repeat</span>
+                            جدولة
+                        </button>
+<button class="bg-background-light dark:bg-background-dark py-2 px-1 rounded-lg text-[10px] font-bold flex flex-col items-center gap-1 border border-[#cecee8] dark:border-[#2a2a4a]">
+<span class="material-symbols-outlined text-sm">person</span>
+                            الملف
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Navbar (iOS Style) -->
+<div class="fixed bottom-0 w-full bg-white/80 dark:bg-[#101022]/80 backdrop-blur-lg border-t border-[#cecee8] dark:border-[#2a2a4a] px-6 py-3 flex justify-between items-center z-50">
+<div class="flex flex-col items-center text-[#49499c] dark:text-[#a0a0d0]">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-[10px] mt-1 font-bold">الرئيسية</span>
+</div>
+<div class="flex flex-col items-center text-primary">
+<span class="material-symbols-outlined">notifications_active</span>
+<span class="text-[10px] mt-1 font-bold">المتأخرات</span>
+</div>
+<div class="flex flex-col items-center text-[#49499c] dark:text-[#a0a0d0]">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="text-[10px] mt-1 font-bold">الرسائل</span>
+</div>
+<div class="flex flex-col items-center text-[#49499c] dark:text-[#a0a0d0]">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] mt-1 font-bold">الحساب</span>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html class="light" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>معاينة فاتورة PDF المطبوعة</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&amp;family=Manrope:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#3c3cf6",
+                        "background-light": "#f5f5f8",
+                        "background-dark": "#101022",
+                    },
+                    fontFamily: {
+                        "display": ["Cairo", "Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Cairo', sans-serif; }
+        .print-shadow { box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1); }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex items-center bg-white dark:bg-slate-900 p-4 border-b border-gray-200 dark:border-slate-800 sticky top-0 z-10">
+<div class="text-primary cursor-pointer">
+<span class="material-symbols-outlined">arrow_forward</span>
+</div>
+<h2 class="text-gray-900 dark:text-white text-lg font-bold leading-tight flex-1 mr-4">معاينة الفاتورة</h2>
+<div class="flex gap-2">
+<button class="flex items-center justify-center rounded-lg h-10 w-10 bg-primary/10 text-primary">
+<span class="material-symbols-outlined">print</span>
+</button>
+<button class="flex items-center justify-center rounded-lg h-10 w-10 bg-primary/10 text-primary">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+</div>
+<div class="max-w-md mx-auto p-4">
+<div class="bg-white dark:bg-slate-900 rounded-lg p-6 print-shadow border border-gray-100 dark:border-slate-800">
+<div class="flex justify-between items-start mb-8">
+<div class="flex flex-col gap-1">
+<div class="w-16 h-16 bg-primary rounded-xl flex items-center justify-center text-white mb-2 overflow-hidden">
+<div class="bg-center bg-no-repeat bg-cover w-full h-full" data-alt="Iraq Techno company logo abstract blue icon" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD2Zrf7POvbMw4YoLkeEuoNfswjdnrWT2NCmm7Rct0HVnWkhRtjGwE7nm6DnYfoWpI3t7eUTvO5cfaCQVxaVtIzNo3jjJkzcoeGMvC66P24c6edsXE2F0a9VeixmNFFmW-zke_epC-yASULs_CYjWg36haKgXu9fEESzSvMNHLYOfhWiuuBe6Y6X4nU7kvzDARsgbAdWY34OnU1kbhXNpDPT7OYyOvdSkkhGss4QMG9eYH2bJo9QN4ZaPtd95naoEgBHh5_0QEUZwY");'></div>
+</div>
+<h1 class="text-xl font-bold text-gray-900 dark:text-white">عراق تكنو</h1>
+<p class="text-xs text-gray-500 dark:text-gray-400">للتجارة والأجهزة الإلكترونية</p>
+</div>
+<div class="text-left flex flex-col items-end">
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-xs font-bold mb-2">فاتورة بيع بالتقسيط</span>
+<p class="text-sm font-bold text-gray-900 dark:text-white">#INV-9902</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">التاريخ: 2023/10/24</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 mb-8">
+<div class="border-r-2 border-primary/20 pr-4">
+<p class="text-[10px] uppercase tracking-wider text-gray-400 dark:text-gray-500 mb-1">العميل</p>
+<p class="text-sm font-bold text-gray-800 dark:text-gray-200">أحمد محمد علي</p>
+<p class="text-xs text-gray-500">بغداد، الكرادة</p>
+<p class="text-xs text-gray-500">+964 770 000 0000</p>
+</div>
+<div class="pr-2">
+<p class="text-[10px] uppercase tracking-wider text-gray-400 dark:text-gray-500 mb-1">البائع</p>
+<p class="text-sm font-bold text-gray-800 dark:text-gray-200">قسم المبيعات</p>
+<p class="text-xs text-gray-500">منفذ الفرع الرئيسي</p>
+<p class="text-xs text-gray-500">تواصل: info@iraqtechno.iq</p>
+</div>
+</div>
+<div class="mb-8">
+<div class="grid grid-cols-4 bg-gray-50 dark:bg-slate-800 p-2 rounded text-[10px] font-bold text-gray-500 mb-2">
+<div class="col-span-1">المنتج</div>
+<div class="text-center">الكمية</div>
+<div class="text-center">السعر</div>
+<div class="text-left">المجموع</div>
+</div>
+<div class="space-y-3">
+<div class="grid grid-cols-4 px-2 text-sm">
+<div class="col-span-1 text-gray-800 dark:text-gray-200 font-medium">iPhone 15 Pro</div>
+<div class="text-center text-gray-600 dark:text-gray-400">1</div>
+<div class="text-center text-gray-600 dark:text-gray-400">1,200$</div>
+<div class="text-left text-gray-800 dark:text-gray-200 font-bold">1,200$</div>
+</div>
+<div class="grid grid-cols-4 px-2 text-sm border-t border-gray-50 dark:border-slate-800 pt-2">
+<div class="col-span-1 text-gray-800 dark:text-gray-200 font-medium">AirPods Pro</div>
+<div class="text-center text-gray-600 dark:text-gray-400">1</div>
+<div class="text-center text-gray-600 dark:text-gray-400">250$</div>
+<div class="text-left text-gray-800 dark:text-gray-200 font-bold">250$</div>
+</div>
+</div>
+</div>
+<div class="mb-8 border border-gray-100 dark:border-slate-800 rounded-lg overflow-hidden">
+<div class="bg-primary/5 p-2 border-b border-gray-100 dark:border-slate-800">
+<p class="text-xs font-bold text-primary">جدول الأقساط الشهرية</p>
+</div>
+<div class="p-3 space-y-2">
+<div class="flex justify-between text-[11px] border-b border-dashed border-gray-100 dark:border-slate-800 pb-1">
+<span class="text-gray-500">القسط 1 - 2023/11/24</span>
+<span class="font-bold text-gray-800 dark:text-gray-200">150,000 IQD</span>
+</div>
+<div class="flex justify-between text-[11px] border-b border-dashed border-gray-100 dark:border-slate-800 pb-1">
+<span class="text-gray-500">القسط 2 - 2023/12/24</span>
+<span class="font-bold text-gray-800 dark:text-gray-200">150,000 IQD</span>
+</div>
+<div class="flex justify-between text-[11px]">
+<span class="text-gray-500">... الأقساط المتبقية (10 أشهر)</span>
+<span class="text-primary italic">عرض الكل</span>
+</div>
+</div>
+</div>
+<div class="bg-gray-900 dark:bg-primary/20 text-white dark:text-primary rounded-xl p-4 space-y-3 mb-8">
+<div class="flex justify-between text-sm opacity-80">
+<span>المبلغ الكلي:</span>
+<span class="font-bold">1,450$ ≈ 1,914,000 IQD</span>
+</div>
+<div class="flex justify-between text-sm opacity-80">
+<span>المبلغ المدفوع (المقدمة):</span>
+<span>300,000 IQD</span>
+</div>
+<div class="pt-2 border-t border-white/20 dark:border-primary/30 flex justify-between items-center">
+<span class="text-sm font-bold">المتبقي بذمة العميل:</span>
+<span class="text-xl font-bold">1,614,000 IQD</span>
+</div>
+</div>
+<div class="mb-8 p-4 bg-gray-50 dark:bg-slate-800/50 rounded-lg border border-gray-100 dark:border-slate-800">
+<h3 class="text-xs font-bold text-gray-800 dark:text-white mb-2 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">gavel</span>
+                    الشروط والأحكام القانونية:
+                </h3>
+<ul class="text-[9px] text-gray-500 dark:text-gray-400 space-y-1 leading-relaxed list-disc pr-4">
+<li>تعتبر البضاعة ملكاً للشركة "عراق تكنو" ولا تنتقل ملكيتها للزبون إلا بعد سداد كامل الأقساط والمستحقات المالية.</li>
+<li>في حال تأخر الزبون عن سداد القسط الشهري لمدة تتجاوز 7 أيام، تفرض غرامة تأخيرية بنسبة 2% من قيمة القسط عن كل أسبوع تأخير.</li>
+<li>يتم استبدال المنتج في حالة وجود عيب مصنعي خلال 3 أيام من تاريخ الاستلام، بشرط وجود التغليف الأصلي وعدم سوء الاستخدام.</li>
+<li>لا يحق للزبون المطالبة باسترجاع المبالغ المدفوعة (المقدمة) في حال إلغاء عملية الشراء بعد مرور 24 ساعة على توقيع العقد.</li>
+<li>يحق للشركة اتخاذ كافة الإجراءات القانونية اللازمة في حال التخلف عن السداد لأكثر من قسطين متتاليين.</li>
+</ul>
+</div>
+<div class="mt-4 grid grid-cols-2 gap-8">
+<div class="text-center">
+<div class="h-16 border-b border-gray-200 dark:border-slate-800 mb-2 flex items-end justify-center">
+<span class="text-[10px] text-gray-300 italic">توقيع المستلم</span>
+</div>
+<p class="text-xs text-gray-500">توقيع واسم الزبون</p>
+</div>
+<div class="text-center relative">
+<div class="h-16 border-b border-gray-200 dark:border-slate-800 mb-2 flex items-center justify-center">
+<div class="absolute w-14 h-14 border-2 border-red-500/30 rounded-full flex items-center justify-center text-[8px] text-red-500/40 rotate-12 font-bold uppercase tracking-tighter text-center leading-none">
+                            Iraq Techno<br/>Approved
+                        </div>
+</div>
+<p class="text-xs text-gray-500">الختم الرسمي للمؤسسة</p>
+</div>
+</div>
+<div class="mt-8 text-center">
+<p class="text-[10px] text-gray-400">شكراً لثقتكم بنا. هذه الفاتورة صدرت إلكترونياً وتعتبر سنداً قانونياً.</p>
+<div class="flex justify-center gap-4 mt-2">
+<span class="material-symbols-outlined text-gray-300 text-sm">language</span>
+<span class="material-symbols-outlined text-gray-300 text-sm">location_on</span>
+<span class="material-symbols-outlined text-gray-300 text-sm">call</span>
+</div>
+</div>
+</div>
+<div class="mt-6 flex flex-col gap-3">
+<button class="w-full bg-primary text-white font-bold py-4 rounded-xl flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">download</span>
+                تحميل نسخة PDF
+            </button>
+<button class="w-full bg-white dark:bg-slate-800 text-gray-700 dark:text-gray-200 font-bold py-4 rounded-xl border border-gray-200 dark:border-slate-700">
+                إرسال إلى واتساب
+            </button>
+</div>
+</div>
+
+</body></html>

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html class="light" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#3c3cf6",
+                        "background-light": "#f5f5f8",
+                        "background-dark": "#101022",
+                    },
+                    fontFamily: {
+                        "display": ["Cairo", "Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            font-family: 'Cairo', sans-serif;
+            min-height: 100dvh;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .dark .glass-card {
+            background: rgba(16, 16, 34, 0.8);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .shadow-3d {
+            box-shadow: 0 12px 20px -5px rgba(0, 0, 0, 0.1), 0 5px 10px -5px rgba(0, 0, 0, 0.04), inset 0 -4px 0 rgba(0,0,0,0.05);
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        #export-toggle:checked ~ #export-overlay {
+            display: flex;
+        }
+        #export-toggle:checked ~ #export-sheet {
+            transform: translateY(0);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#0d0d1c] dark:text-white transition-colors duration-300">
+<input class="hidden" id="export-toggle" type="checkbox"/>
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden pb-32">
+<div class="flex items-center px-4 pt-6 pb-2 justify-between sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-full bg-white dark:bg-gray-800 shadow-sm">
+<span class="material-symbols-outlined">menu</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-tight flex-1 text-center">إدارة المخزون والموديلات</h2>
+<div class="flex gap-2 items-center">
+<label class="flex items-center justify-center rounded-full size-10 bg-white dark:bg-gray-800 shadow-sm text-primary cursor-pointer active:scale-95 transition-transform" for="export-toggle">
+<span class="material-symbols-outlined">ios_share</span>
+</label>
+</div>
+</div>
+<div class="px-4 mt-4">
+<div class="relative group">
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-gray-400">search</span>
+<input class="w-full bg-white dark:bg-gray-800 border-none rounded-xl py-4 pr-12 pl-4 shadow-sm focus:ring-2 focus:ring-primary text-sm font-medium" placeholder="ابحث عن موديل أو SKU..." type="text"/>
+</div>
+</div>
+<div class="px-4 mt-6 overflow-x-auto hide-scrollbar">
+<div class="flex gap-3 min-w-max pb-2">
+<button class="bg-primary text-white px-6 py-2.5 rounded-full text-sm font-bold shadow-md">الكل</button>
+<button class="bg-white dark:bg-gray-800 text-gray-500 dark:text-gray-400 px-6 py-2.5 rounded-full text-sm font-bold shadow-sm border border-gray-100 dark:border-gray-700">هواتف ذكية</button>
+<button class="bg-white dark:bg-gray-800 text-gray-500 dark:text-gray-400 px-6 py-2.5 rounded-full text-sm font-bold shadow-sm border border-gray-100 dark:border-gray-700">ساعات ذكية</button>
+<button class="bg-white dark:bg-gray-800 text-gray-500 dark:text-gray-400 px-6 py-2.5 rounded-full text-sm font-bold shadow-sm border border-gray-100 dark:border-gray-700">إكسسوارات</button>
+<button class="bg-white dark:bg-gray-800 text-gray-500 dark:text-gray-400 px-6 py-2.5 rounded-full text-sm font-bold shadow-sm border border-gray-100 dark:border-gray-700">أجهزة تابلت</button>
+</div>
+</div>
+<div class="px-4 mt-4 flex flex-col gap-5">
+<div class="bg-white dark:bg-gray-800 rounded-2xl p-4 shadow-3d border border-gray-100 dark:border-gray-700">
+<div class="flex gap-4">
+<div class="size-24 bg-gray-100 dark:bg-gray-900 rounded-xl overflow-hidden flex items-center justify-center shrink-0 border border-gray-50 dark:border-gray-700">
+<span class="material-symbols-outlined text-4xl text-gray-300">smartphone</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-bold text-base truncate">iPhone 15 Pro Max</h3>
+<span class="bg-green-100 dark:bg-green-900/30 text-green-600 dark:text-green-400 text-[10px] font-bold px-2 py-0.5 rounded-full">متوفر (12)</span>
+</div>
+<p class="text-xs text-gray-400 mb-2">SKU: IP15PM-256-BLUE</p>
+<div class="grid grid-cols-2 gap-2 mt-2">
+<div class="bg-gray-50 dark:bg-gray-900/50 p-2 rounded-lg">
+<p class="text-[9px] text-gray-400 font-bold uppercase">سعر البيع</p>
+<p class="text-xs font-bold text-primary">1,650,000 د.ع</p>
+<p class="text-[10px] text-gray-400">$1,065.00</p>
+</div>
+<div class="bg-gray-50 dark:bg-gray-900/50 p-2 rounded-lg">
+<p class="text-[9px] text-gray-400 font-bold uppercase">سعر الشراء</p>
+<p class="text-xs font-bold">1,420,000 د.ع</p>
+<p class="text-[10px] text-gray-400">$916.00</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-4 flex gap-3 pt-3 border-t border-gray-50 dark:border-gray-700">
+<button class="flex-1 bg-primary/10 text-primary py-2.5 rounded-xl text-xs font-bold flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">edit_square</span>
+                        تعديل المخزون
+                    </button>
+<button class="flex-1 bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-gray-300 py-2.5 rounded-xl text-xs font-bold flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">history</span>
+                        السجل
+                    </button>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-800 rounded-2xl p-4 shadow-3d border border-gray-100 dark:border-gray-700">
+<div class="flex gap-4">
+<div class="size-24 bg-gray-100 dark:bg-gray-900 rounded-xl overflow-hidden flex items-center justify-center shrink-0 border border-gray-50 dark:border-gray-700">
+<span class="material-symbols-outlined text-4xl text-gray-300">smartphone</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-bold text-base truncate">Samsung Galaxy S24 Ultra</h3>
+<span class="bg-red-100 dark:bg-red-900/30 text-red-600 dark:text-red-400 text-[10px] font-bold px-2 py-0.5 rounded-full">نقص (2)</span>
+</div>
+<p class="text-xs text-gray-400 mb-2">SKU: SAM-S24U-512-BL</p>
+<div class="grid grid-cols-2 gap-2 mt-2">
+<div class="bg-gray-50 dark:bg-gray-900/50 p-2 rounded-lg">
+<p class="text-[9px] text-gray-400 font-bold uppercase">سعر البيع</p>
+<p class="text-xs font-bold text-primary">1,480,000 د.ع</p>
+<p class="text-[10px] text-gray-400">$955.00</p>
+</div>
+<div class="bg-gray-50 dark:bg-gray-900/50 p-2 rounded-lg">
+<p class="text-[9px] text-gray-400 font-bold uppercase">سعر الشراء</p>
+<p class="text-xs font-bold">1,310,000 د.ع</p>
+<p class="text-[10px] text-gray-400">$845.00</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-4 flex gap-3 pt-3 border-t border-gray-50 dark:border-gray-700">
+<a href="9.html" class="flex-1 bg-primary/10 text-primary py-2.5 rounded-xl text-xs font-bold flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">edit_square</span>
+                        تعديل المخزون
+                    </a>
+<button class="flex-1 bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-gray-300 py-2.5 rounded-xl text-xs font-bold flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">history</span>
+                        السجل
+                    </button>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-800 rounded-2xl p-4 shadow-3d border border-gray-100 dark:border-gray-700">
+<div class="flex gap-4">
+<div class="size-24 bg-gray-100 dark:bg-gray-900 rounded-xl overflow-hidden flex items-center justify-center shrink-0 border border-gray-50 dark:border-gray-700">
+<span class="material-symbols-outlined text-4xl text-gray-300">headphones</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-bold text-base truncate">AirPods Pro Gen 2</h3>
+<span class="bg-green-100 dark:bg-green-900/30 text-green-600 dark:text-green-400 text-[10px] font-bold px-2 py-0.5 rounded-full">متوفر (35)</span>
+</div>
+<p class="text-xs text-gray-400 mb-2">SKU: ACC-APRO2-W</p>
+<div class="grid grid-cols-2 gap-2 mt-2">
+<div class="bg-gray-50 dark:bg-gray-900/50 p-2 rounded-lg">
+<p class="text-[9px] text-gray-400 font-bold uppercase">سعر البيع</p>
+<p class="text-xs font-bold text-primary">320,000 د.ع</p>
+<p class="text-[10px] text-gray-400">$206.00</p>
+</div>
+<div class="bg-gray-50 dark:bg-gray-900/50 p-2 rounded-lg">
+<p class="text-[9px] text-gray-400 font-bold uppercase">سعر الشراء</p>
+<p class="text-xs font-bold">285,000 د.ع</p>
+<p class="text-[10px] text-gray-400">$184.00</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-4 flex gap-3 pt-3 border-t border-gray-50 dark:border-gray-700">
+<button class="flex-1 bg-primary/10 text-primary py-2.5 rounded-xl text-xs font-bold flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">edit_square</span>
+                        تعديل المخزون
+                    </button>
+<button class="flex-1 bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-gray-300 py-2.5 rounded-xl text-xs font-bold flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">history</span>
+                        السجل
+                    </button>
+</div>
+</div>
+</div>
+<button class="fixed bottom-24 left-6 size-14 bg-primary text-white rounded-2xl shadow-xl flex items-center justify-center active:scale-95 transition-transform z-40">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+<div class="fixed bottom-0 left-0 right-0 bg-white/90 dark:bg-gray-900/90 backdrop-blur-xl border-t border-gray-200 dark:border-gray-800 px-6 py-3 flex justify-between items-center z-[100]">
+<div class="flex flex-col items-center gap-1 text-gray-400">
+<a href="index.html" class="flex flex-col items-center gap-1 text-gray-400">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-bold">الرئيسية</span>
+</a>
+</div>
+<div class="flex flex-col items-center gap-1 text-gray-400">
+<a href="5.html" class="flex flex-col items-center gap-1 text-gray-400">
+<span class="material-symbols-outlined">group</span>
+<span class="text-[10px] font-bold">العملاء</span>
+</a>
+</div>
+<div class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">inventory_2</span>
+<span class="text-[10px] font-bold">المخزون</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-gray-400">
+<a href="2.html" class="flex flex-col items-center gap-1 text-gray-400">
+<span class="material-symbols-outlined">bar_chart</span>
+<span class="text-[10px] font-bold">التقارير</span>
+</a>
+</div>
+<div class="flex flex-col items-center gap-1 text-gray-400">
+<a href="11.html" class="flex flex-col items-center gap-1 text-gray-400">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-[10px] font-bold">الإعدادات</span>
+</a>
+</div>
+</div>
+</div>
+<label class="fixed inset-0 bg-black/60 backdrop-blur-sm z-[150] hidden cursor-default items-end justify-center" for="export-toggle" id="export-overlay"></label>
+<div class="fixed bottom-0 left-0 right-0 bg-white dark:bg-gray-900 z-[200] rounded-t-3xl p-6 transition-transform duration-300 translate-y-full shadow-3d border-t border-gray-100 dark:border-gray-800" id="export-sheet">
+<div class="w-12 h-1 bg-gray-300 dark:bg-gray-700 rounded-full mx-auto mb-6"></div>
+<div class="flex items-center justify-between mb-8">
+<h2 class="text-xl font-bold">تصدير بيانات المخزون</h2>
+<label class="size-8 flex items-center justify-center bg-gray-100 dark:bg-gray-800 rounded-full text-gray-500 cursor-pointer" for="export-toggle">
+<span class="material-symbols-outlined text-lg">close</span>
+</label>
+</div>
+<div class="mb-8">
+<p class="text-sm font-bold text-gray-500 dark:text-gray-400 mb-4 px-1">البيانات المراد تصديرها</p>
+<div class="grid grid-cols-1 gap-3">
+<label class="flex items-center justify-between p-4 rounded-xl border-2 border-primary/10 bg-primary/5 cursor-pointer">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">description</span>
+<span class="text-sm font-bold">تقرير المخزون الكامل</span>
+</div>
+<input checked="" class="text-primary focus:ring-primary h-5 w-5" name="export-type" type="radio"/>
+</label>
+<label class="flex items-center justify-between p-4 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 cursor-pointer">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-gray-400">summarize</span>
+<span class="text-sm font-bold">الملخص فقط</span>
+</div>
+<input class="text-primary focus:ring-primary h-5 w-5" name="export-type" type="radio"/>
+</label>
+<label class="flex items-center justify-between p-4 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 cursor-pointer">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-gray-400">report_problem</span>
+<span class="text-sm font-bold">قائمة النواقص فقط</span>
+</div>
+<input class="text-primary focus:ring-primary h-5 w-5" name="export-type" type="radio"/>
+</label>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<button class="flex flex-col items-center justify-center gap-3 p-6 bg-red-50 dark:bg-red-900/20 border border-red-100 dark:border-red-900/30 rounded-2xl shadow-sm active:scale-95 transition-transform group">
+<div class="size-14 bg-red-500 text-white rounded-2xl flex items-center justify-center shadow-lg shadow-red-500/30 group-hover:rotate-6 transition-transform">
+<span class="material-symbols-outlined text-3xl">picture_as_pdf</span>
+</div>
+<span class="text-sm font-bold text-red-700 dark:text-red-400">PDF</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-3 p-6 bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-100 dark:border-emerald-900/30 rounded-2xl shadow-sm active:scale-95 transition-transform group">
+<div class="size-14 bg-emerald-500 text-white rounded-2xl flex items-center justify-center shadow-lg shadow-emerald-500/30 group-hover:rotate-6 transition-transform">
+<span class="material-symbols-outlined text-3xl">table_view</span>
+</div>
+<span class="text-sm font-bold text-emerald-700 dark:text-emerald-400">Excel</span>
+</button>
+</div>
+<div class="mt-8 mb-4">
+<button class="w-full bg-primary text-white py-4 rounded-xl font-bold text-base shadow-lg shadow-primary/30">
+                بدء التصدير
+            </button>
+</div>
+</div>
+
+</body></html>

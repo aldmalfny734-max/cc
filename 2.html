@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html class="light" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#3c3cf6",
+                        "background-light": "#f5f5f8",
+                        "background-dark": "#101022",
+                    },
+                    fontFamily: {
+                        "display": ["Cairo", "Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            font-family: 'Cairo', sans-serif;
+            min-height: 100dvh;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.1);
+        }
+        .dark .glass-card {
+            background: rgba(16, 16, 34, 0.8);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .shadow-3d {
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04), inset 0 -2px 4px rgba(0,0,0,0.1);
+        }
+        .shadow-3d-green {
+            box-shadow: 0 10px 15px -3px rgba(34, 197, 94, 0.2), 0 4px 6px -2px rgba(34, 197, 94, 0.05), inset 0 -2px 4px rgba(0,0,0,0.1);
+        }
+        .shadow-3d-yellow {
+            box-shadow: 0 10px 15px -3px rgba(234, 179, 8, 0.2), 0 4px 6px -2px rgba(234, 179, 8, 0.05), inset 0 -2px 4px rgba(0,0,0,0.1);
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }#export-toggle:checked ~ #export-overlay {
+            display: flex;
+        }
+        #export-toggle:checked ~ #export-sheet {
+            transform: translateY(0);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#0d0d1c] dark:text-white transition-colors duration-300">
+<input class="hidden" id="export-toggle" type="checkbox"/>
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden pb-32">
+<div class="flex items-center px-4 pt-6 pb-2 justify-between sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-full bg-white dark:bg-gray-800 shadow-sm">
+<span class="material-symbols-outlined">menu</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-tight flex-1 text-center">التقارير المالية</h2>
+<div class="flex gap-2 items-center">
+<label class="flex items-center justify-center rounded-full size-10 bg-white dark:bg-gray-800 shadow-sm text-primary cursor-pointer active:scale-95 transition-transform" for="export-toggle">
+<span class="material-symbols-outlined">ios_share</span>
+</label>
+<button class="flex items-center justify-center rounded-full size-10 bg-white dark:bg-gray-800 shadow-sm text-primary">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</div>
+<div class="px-4 mt-4 overflow-x-auto hide-scrollbar">
+<div class="flex gap-2 min-w-max">
+<button class="bg-primary text-white px-5 py-2 rounded-full text-sm font-bold shadow-md">اليوم</button>
+<button class="bg-white dark:bg-gray-800 text-gray-500 dark:text-gray-400 px-5 py-2 rounded-full text-sm font-bold shadow-sm">الأسبوع</button>
+<button class="bg-white dark:bg-gray-800 text-gray-500 dark:text-gray-400 px-5 py-2 rounded-full text-sm font-bold shadow-sm">الشهر</button>
+<button class="bg-white dark:bg-gray-800 text-gray-500 dark:text-gray-400 px-5 py-2 rounded-full text-sm font-bold shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">calendar_month</span>
+                    مخصص
+                </button>
+</div>
+</div>
+<div class="p-4">
+<div class="bg-gradient-to-br from-[#3c3cf6] via-[#2563eb] to-[#1d4ed8] p-6 rounded-2xl shadow-3d text-white relative overflow-hidden">
+<div class="absolute -right-6 -top-6 size-32 bg-white/10 rounded-full blur-2xl"></div>
+<div class="flex justify-between items-start mb-6">
+<div>
+<p class="text-white/80 text-sm font-medium">إجمالي الإيرادات</p>
+<h3 class="text-3xl font-bold mt-1">75,250,000</h3>
+<p class="text-xs text-white/70">دينار عراقي</p>
+</div>
+<div class="bg-white/20 p-2 rounded-lg backdrop-blur-md">
+<span class="material-symbols-outlined">trending_up</span>
+</div>
+</div>
+<div class="border-t border-white/20 pt-4 flex items-center justify-between">
+<div>
+<p class="text-white/70 text-[10px] uppercase tracking-wider font-bold">المكافئ بالدولار</p>
+<p class="text-lg font-bold tracking-tight">$ 48,548.38</p>
+</div>
+<div class="text-right">
+<span class="bg-green-400/20 text-green-300 text-[10px] font-bold px-2 py-0.5 rounded-full">+12.5%</span>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 px-4">
+<div class="bg-emerald-500 p-4 rounded-xl shadow-3d-green text-white">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-lg">payments</span>
+<p class="text-white/90 text-xs font-bold">التحصيلات</p>
+</div>
+<p class="text-lg font-bold">12,400,000</p>
+<p class="text-[10px] text-emerald-100">د.ع</p>
+</div>
+<div class="bg-amber-500 p-4 rounded-xl shadow-3d-yellow text-white">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-lg">event_busy</span>
+<p class="text-white/90 text-xs font-bold">المتأخرات</p>
+</div>
+<p class="text-lg font-bold">3,150,000</p>
+<p class="text-[10px] text-amber-100">د.ع</p>
+</div>
+</div>
+<div class="p-4 mt-2">
+<div class="bg-white dark:bg-gray-800 p-4 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700">
+<div class="flex justify-between items-center mb-6">
+<p class="font-bold text-sm">اتجاهات المبيعات (30 يوم)</p>
+<span class="material-symbols-outlined text-gray-400">more_vert</span>
+</div>
+<div class="flex items-end justify-between h-32 gap-1 px-1">
+<div class="w-2 bg-primary/20 rounded-t h-[40%]"></div>
+<div class="w-2 bg-primary/40 rounded-t h-[60%]"></div>
+<div class="w-2 bg-primary/20 rounded-t h-[30%]"></div>
+<div class="w-2 bg-primary h-[85%]"></div>
+<div class="w-2 bg-primary/30 rounded-t h-[50%]"></div>
+<div class="w-2 bg-primary/10 rounded-t h-[20%]"></div>
+<div class="w-2 bg-primary/60 rounded-t h-[70%]"></div>
+<div class="w-2 bg-primary/40 rounded-t h-[55%]"></div>
+<div class="w-2 bg-primary h-full"></div>
+<div class="w-2 bg-primary/20 rounded-t h-[40%]"></div>
+<div class="w-2 bg-primary/40 rounded-t h-[60%]"></div>
+<div class="w-2 bg-primary/20 rounded-t h-[30%]"></div>
+<div class="w-2 bg-primary h-[90%]"></div>
+</div>
+<div class="flex justify-between mt-2 text-[10px] text-gray-400 font-bold">
+<span>1 فبراير</span>
+<span>15 فبراير</span>
+<span>30 فبراير</span>
+</div>
+</div>
+</div>
+<div class="mt-4 px-4">
+<div class="flex items-center justify-between mb-3">
+<h3 class="font-bold text-base">آخر المعاملات المالية</h3>
+<div class="flex gap-2">
+<button class="text-primary text-xs font-bold flex items-center gap-1 border border-primary/20 px-3 py-1 rounded-lg">
+<span class="material-symbols-outlined text-sm">filter_alt</span>
+                        الفروع
+                    </button>
+<button class="text-primary text-xs font-bold flex items-center gap-1 border border-primary/20 px-3 py-1 rounded-lg">
+<span class="material-symbols-outlined text-sm">payments</span>
+                        العملة
+                    </button>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between bg-white dark:bg-gray-800 p-4 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700">
+<div class="flex items-center gap-3">
+<div class="size-10 bg-green-100 dark:bg-green-900/30 text-green-600 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">south_west</span>
+</div>
+<div>
+<p class="text-sm font-bold">تسديد قسط #4421</p>
+<p class="text-[10px] text-gray-400">فرع المنصور • 10:45 ص</p>
+</div>
+</div>
+<div class="text-left">
+<p class="text-sm font-bold text-green-600">+250,000</p>
+<p class="text-[10px] text-gray-400">IQD</p>
+</div>
+</div>
+<div class="flex items-center justify-between bg-white dark:bg-gray-800 p-4 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700">
+<div class="flex items-center gap-3">
+<div class="size-10 bg-blue-100 dark:bg-blue-900/30 text-blue-600 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">description</span>
+</div>
+<div>
+<p class="text-sm font-bold">دفعة مقدمة - آيفون 15</p>
+<p class="text-[10px] text-gray-400">فرع الكرادة • 09:20 ص</p>
+</div>
+</div>
+<div class="text-left">
+<p class="text-sm font-bold text-blue-600">$ 450.00</p>
+<p class="text-[10px] text-gray-400">USD</p>
+</div>
+</div>
+</div>
+</div>
+<div class="fixed bottom-0 left-0 right-0 bg-white/90 dark:bg-gray-900/90 backdrop-blur-xl border-t border-gray-200 dark:border-gray-800 px-6 py-3 flex justify-between items-center z-[100]">
+<div class="flex flex-col items-center gap-1 text-gray-400">
+<a href="index.html" class="flex flex-col items-center gap-1 text-gray-400">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-bold">الرئيسية</span>
+</a>
+</div>
+<div class="flex flex-col items-center gap-1 text-gray-400">
+<a href="5.html" class="flex flex-col items-center gap-1 text-gray-400">
+<span class="material-symbols-outlined">group</span>
+<span class="text-[10px] font-bold">العملاء</span>
+</a>
+</div>
+<div class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">bar_chart</span>
+<span class="text-[10px] font-bold">التقارير</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-gray-400">
+<a href="3.html" class="flex flex-col items-center gap-1 text-gray-400">
+<span class="material-symbols-outlined">inventory_2</span>
+<span class="text-[10px] font-bold">العقود</span>
+</a>
+</div>
+<div class="flex flex-col items-center gap-1 text-gray-400">
+<a href="11.html" class="flex flex-col items-center gap-1 text-gray-400">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-[10px] font-bold">الإعدادات</span>
+</a>
+</div>
+</div>
+</div>
+<label class="fixed inset-0 bg-black/60 backdrop-blur-sm z-[150] hidden cursor-default items-end justify-center" for="export-toggle" id="export-overlay"></label>
+<div class="fixed bottom-0 left-0 right-0 bg-white dark:bg-gray-900 z-[200] rounded-t-3xl p-6 transition-transform duration-300 translate-y-full shadow-3d border-t border-gray-100 dark:border-gray-800" id="export-sheet">
+<div class="w-12 h-1 bg-gray-300 dark:bg-gray-700 rounded-full mx-auto mb-6"></div>
+<div class="flex items-center justify-between mb-8">
+<h2 class="text-xl font-bold">تصدير التقارير المالية</h2>
+<label class="size-8 flex items-center justify-center bg-gray-100 dark:bg-gray-800 rounded-full text-gray-500 cursor-pointer" for="export-toggle">
+<span class="material-symbols-outlined text-lg">close</span>
+</label>
+</div>
+<div class="mb-8">
+<p class="text-sm font-bold text-gray-500 dark:text-gray-400 mb-4 px-1">نطاق البيانات المراد تصديرها</p>
+<div class="grid grid-cols-1 gap-3">
+<label class="flex items-center justify-between p-4 rounded-xl border-2 border-primary/10 bg-primary/5 cursor-pointer">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">description</span>
+<span class="text-sm font-bold">التقرير الكامل</span>
+</div>
+<input checked="" class="text-primary focus:ring-primary h-5 w-5" name="export-type" type="radio"/>
+</label>
+<label class="flex items-center justify-between p-4 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 cursor-pointer">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-gray-400">summarize</span>
+<span class="text-sm font-bold">الملخص المالي فقط</span>
+</div>
+<input class="text-primary focus:ring-primary h-5 w-5" name="export-type" type="radio"/>
+</label>
+<label class="flex items-center justify-between p-4 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 cursor-pointer">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-gray-400">list_alt</span>
+<span class="text-sm font-bold">قائمة المعاملات</span>
+</div>
+<input class="text-primary focus:ring-primary h-5 w-5" name="export-type" type="radio"/>
+</label>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<button class="flex flex-col items-center justify-center gap-3 p-6 bg-red-50 dark:bg-red-900/20 border border-red-100 dark:border-red-900/30 rounded-2xl shadow-sm active:scale-95 transition-transform group">
+<div class="size-14 bg-red-500 text-white rounded-2xl flex items-center justify-center shadow-lg shadow-red-500/30 group-hover:rotate-6 transition-transform">
+<span class="material-symbols-outlined text-3xl">picture_as_pdf</span>
+</div>
+<span class="text-sm font-bold text-red-700 dark:text-red-400">تصدير PDF</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-3 p-6 bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-100 dark:border-emerald-900/30 rounded-2xl shadow-sm active:scale-95 transition-transform group">
+<div class="size-14 bg-emerald-500 text-white rounded-2xl flex items-center justify-center shadow-lg shadow-emerald-500/30 group-hover:rotate-6 transition-transform">
+<span class="material-symbols-outlined text-3xl">table_view</span>
+</div>
+<span class="text-sm font-bold text-emerald-700 dark:text-emerald-400">تصدير Excel</span>
+</button>
+</div>
+<div class="mt-8 mb-4">
+<button class="w-full bg-gray-900 dark:bg-white text-white dark:text-gray-900 py-4 rounded-xl font-bold text-base shadow-lg shadow-gray-200 dark:shadow-none">
+                تحميل الملف المختار
+            </button>
+</div>
+</div>
+
+</body></html>

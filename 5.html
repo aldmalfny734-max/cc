@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+
+<html class="light" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans+Arabic:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#3c3cf6",
+                        "background-light": "#f5f5f8",
+                        "background-dark": "#101022",
+                    },
+                    fontFamily: {
+                        "display": ["Noto Sans Arabic", "Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Noto Sans Arabic', 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#0d0d1c] dark:text-white font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<!-- TopAppBar -->
+<div class="sticky top-0 z-10 flex flex-col bg-background-light dark:bg-background-dark border-b border-gray-200 dark:border-gray-800">
+<div class="flex items-center p-4 pb-2 justify-between">
+<div class="text-primary flex size-12 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined text-[28px]">menu</span>
+</div>
+<h2 class="text-[#0d0d1c] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">المجموعات والمتأخرات</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex cursor-pointer items-center justify-center rounded-xl h-12 bg-transparent text-primary">
+<span class="material-symbols-outlined text-[28px]">tune</span>
+</button>
+</div>
+</div>
+<!-- Filter Pills -->
+<div class="flex gap-3 p-4 pt-2 overflow-x-auto no-scrollbar">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-xl bg-primary text-white px-4">
+<p class="text-sm font-bold">الكل</p>
+<span class="material-symbols-outlined text-[18px]">keyboard_arrow_down</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 px-4">
+<p class="text-sm font-medium">عالي الأولوية</p>
+<span class="material-symbols-outlined text-[18px]">priority_high</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 px-4">
+<p class="text-sm font-medium">الأقرب مكاناً</p>
+<span class="material-symbols-outlined text-[18px]">near_me</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 px-4">
+<p class="text-sm font-medium">المتأخرة جداً</p>
+<span class="material-symbols-outlined text-[18px]">history</span>
+</button>
+</div>
+</div>
+<!-- Agent Info Summary -->
+<div class="px-4 py-3 bg-primary/10 mx-4 mt-4 rounded-xl border border-primary/20 flex items-center justify-between">
+<div>
+<p class="text-xs text-primary font-bold uppercase">إجمالي التحصيل اليوم</p>
+<p class="text-xl font-bold text-primary">425,000 د.ع</p>
+</div>
+<div class="text-left">
+<p class="text-xs text-gray-500 dark:text-gray-400">المهام المتبقية</p>
+<p class="text-lg font-bold text-[#0d0d1c] dark:text-white">8 عملاء</p>
+</div>
+</div>
+<!-- Collection List Container -->
+<div class="flex flex-col gap-3 p-4">
+<!-- Customer Card 1 -->
+<div class="bg-white dark:bg-gray-800 rounded-xl p-4 shadow-sm border border-gray-100 dark:border-gray-700">
+<div class="flex items-start gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-16 w-16 border-2 border-red-500" data-alt="Portrait of a middle aged Iraqi man" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDuXwHXoLRSCvV0gXrIVdusKGPF8p1DzlwIpxMju_11RfovgJLZnkGZrq9pqeLmU-iyTFaJp3l29baB1wvoBogbJS9JEu-XDCY_PGt-KPrbM7BUldUOJ9YxW4OWOJ5erHJtad2gXUj_wgsqN3HlqCkEs8YFdu6U6kGDEJlgiYEfM7yS-o6wVARmMw8Y-HrVCmbFtCMJP5e5lx1Ji8b_6mp4xDuDfeaPuuvAXoelUyrRgaPT4a8TNoqQZ3fR6P9zdWrouZX9YFLqvC0");'></div>
+<div class="flex flex-1 flex-col">
+<div class="flex justify-between items-start">
+<p class="text-[#0d0d1c] dark:text-white text-base font-bold">أحمد محمود علي</p>
+<span class="bg-red-100 text-red-700 text-[10px] px-2 py-0.5 rounded-full font-bold">حرج</span>
+</div>
+<p class="text-red-600 dark:text-red-400 text-sm font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">schedule</span>
+                            تأخير: 12 يوم
+                        </p>
+<p class="text-primary text-lg font-bold">150,000 د.ع</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-xs">location_on</span>
+                            المنصور، شارع 14 رمضان
+                        </p>
+</div>
+</div>
+<div class="flex gap-2 mt-4">
+<button class="flex-1 flex items-center justify-center gap-2 rounded-lg h-11 bg-primary text-white text-sm font-bold">
+<span class="material-symbols-outlined text-lg">payments</span>
+                        تسجيل سداد
+                    </button>
+<button class="flex-1 flex items-center justify-center gap-2 rounded-lg h-11 bg-primary/10 text-primary text-sm font-bold">
+<span class="material-symbols-outlined text-lg">call</span>
+                        جدولة اتصال
+                    </button>
+</div>
+</div>
+<!-- Customer Card 2 -->
+<div class="bg-white dark:bg-gray-800 rounded-xl p-4 shadow-sm border border-gray-100 dark:border-gray-700">
+<div class="flex items-start gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-16 w-16 border-2 border-orange-400" data-alt="Portrait of a young Iraqi customer" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCPmD3y3L1Nr28GrwiGx602lbYU_Du-678kqKY38eenjH3zC2XN48A7hXTTH2kjudzq-1EycidatSIksQWQ439yTjHA1kHNUQmqn3JinOdcv1PnS1bDqfio8NNvs_CH3DMCHLvfA4EMsHBQvNUZHHe5OMVSi7qFKp94ker8-wPKb4KO9xvQvNHlUisfm9FvX1CgozMJ2CD6k60iSGix-pcl5t1qivfcHXP1ViPKZndPtOztRKnjdx6jkMurfN8cp6yOgsuSCh9bhXI");'></div>
+<div class="flex flex-1 flex-col">
+<div class="flex justify-between items-start">
+<p class="text-[#0d0d1c] dark:text-white text-base font-bold">سعد جاسم</p>
+<span class="bg-orange-100 text-orange-700 text-[10px] px-2 py-0.5 rounded-full font-bold">متوسط</span>
+</div>
+<p class="text-orange-600 dark:text-orange-400 text-sm font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">schedule</span>
+                            تأخير: 5 أيام
+                        </p>
+<p class="text-primary text-lg font-bold">200,000 د.ع</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-xs">location_on</span>
+                            الكرادة، ساحة كهرمانة
+                        </p>
+</div>
+</div>
+<div class="flex gap-2 mt-4">
+<button class="flex-1 flex items-center justify-center gap-2 rounded-lg h-11 bg-primary text-white text-sm font-bold">
+<span class="material-symbols-outlined text-lg">payments</span>
+                        تسجيل سداد
+                    </button>
+<button class="flex-1 flex items-center justify-center gap-2 rounded-lg h-11 bg-primary/10 text-primary text-sm font-bold">
+<span class="material-symbols-outlined text-lg">call</span>
+                        جدولة اتصال
+                    </button>
+</div>
+</div>
+<!-- Customer Card 3 -->
+<div class="bg-white dark:bg-gray-800 rounded-xl p-4 shadow-sm border border-gray-100 dark:border-gray-700">
+<div class="flex items-start gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-16 w-16 border-2 border-red-600" data-alt="Portrait of an elderly man" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCNM3Dlud9vSYkm6hU3xjLMwgtfSfpihHsMD1RQjovmRSgmN1AL-lO-EMZGJbkcDvdX-PdrbbwyM25nv642lJ7l4wlm3sKy1PuNaCiosOE-lANquFuGHIJ9wc6BIIzC3LmpFA1r2qgGCRp5Z-6P54DbRLfynCWpTTY-zJ6uTp1J2DJyLFfWBHmGJ_kiaxkC_-ZmhSgZ29ErltRCT0NvQq-K64L0uHCtd2A-53fKLg8zlM4eJIbhiAXAh1tFOCnAgdruMZ3pDi6Dvz0");'></div>
+<div class="flex flex-1 flex-col">
+<div class="flex justify-between items-start">
+<p class="text-[#0d0d1c] dark:text-white text-base font-bold">ياسين طه</p>
+<span class="bg-red-200 text-red-800 text-[10px] px-2 py-0.5 rounded-full font-bold">متأخر جداً</span>
+</div>
+<p class="text-red-700 dark:text-red-500 text-sm font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">warning</span>
+                            تأخير: 20 يوم
+                        </p>
+<p class="text-primary text-lg font-bold">75,000 د.ع</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-xs">location_on</span>
+                            بغداد الجديدة، قرب البريد
+                        </p>
+</div>
+</div>
+<div class="flex gap-2 mt-4">
+<button class="flex-1 flex items-center justify-center gap-2 rounded-lg h-11 bg-primary text-white text-sm font-bold">
+<span class="material-symbols-outlined text-lg">payments</span>
+                        تسجيل سداد
+                    </button>
+<button class="flex-1 flex items-center justify-center gap-2 rounded-lg h-11 bg-primary/10 text-primary text-sm font-bold">
+<span class="material-symbols-outlined text-lg">call</span>
+                        جدولة اتصال
+                    </button>
+</div>
+</div>
+</div>
+<!-- Sticky Map Action FAB -->
+<div class="fixed bottom-24 left-6 z-20">
+<button class="flex h-14 w-14 items-center justify-center rounded-full bg-primary text-white shadow-xl shadow-primary/40">
+<span class="material-symbols-outlined text-2xl">map</span>
+</button>
+</div>
+<!-- Bottom Navigation (iOS style) -->
+<div class="fixed bottom-0 left-0 right-0 h-20 bg-white/80 dark:bg-gray-900/80 backdrop-blur-md border-t border-gray-200 dark:border-gray-800 flex items-center justify-around px-6 pb-4">
+<div class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined">assignment</span>
+<span class="text-[10px] font-bold">المهام</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+<a href="3.html" class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+<span class="material-symbols-outlined">group</span>
+<span class="text-[10px] font-medium">الزبائن</span>
+</a>
+</div>
+<div class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+<a href="2.html" class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+<span class="material-symbols-outlined">analytics</span>
+<span class="text-[10px] font-medium">التقارير</span>
+</a>
+</div>
+<div class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+<a href="15.html" class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium">حسابي</span>
+</a>
+</div>
+</div>
+<!-- Spacer for Bottom Nav -->
+<div class="h-24"></div>
+</div>
+</body></html>

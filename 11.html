@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>الإعدادات العامة - Iraq Techno</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#3B82F6",
+                        "bg-main": "#F7F9FC",
+                        "card-surface": "#FFFFFF",
+                        "text-primary": "#1F2937",
+                        "text-secondary": "#6B7280",
+                        "border-color": "#E5E7EB",
+                    },
+                    fontFamily: {
+                        "display": ["Cairo", "sans-serif"]
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #F7F9FC;
+            color: #1F2937;
+        }
+        .card-3d {
+            box-shadow: 0 4px 12px -2px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+            border: 1px solid #E5E7EB;
+        }
+        .ios-toggle:checked + .toggle-bg {
+            background-color: #3B82F6;
+        }
+        .ios-toggle:checked + .toggle-bg .toggle-dot {
+            transform: translateX(-20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-bg-main text-text-primary min-h-screen">
+<div class="max-w-md mx-auto min-h-screen flex flex-col bg-bg-main pb-24">
+<header class="sticky top-0 z-50 bg-bg-main/90 backdrop-blur-md px-4 py-4 flex items-center justify-between border-b border-border-color">
+<div class="flex items-center gap-3">
+<button class="p-2 hover:bg-white rounded-full transition-colors">
+<span class="material-symbols-outlined align-middle text-text-primary">arrow_forward</span>
+</button>
+<h1 class="text-xl font-bold text-text-primary">الإعدادات العامة</h1>
+</div>
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">settings</span>
+</div>
+</header>
+<main class="flex-1 px-4 py-6 space-y-8">
+<section class="space-y-4">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary">notifications_active</span>
+<h2 class="text-lg font-bold text-text-primary">إعدادات التنبيهات</h2>
+</div>
+<div class="bg-card-surface card-3d rounded-2xl overflow-hidden divide-y divide-border-color">
+<div class="flex items-center justify-between p-4">
+<div class="flex items-center gap-3">
+<div class="p-2 bg-blue-50 rounded-lg">
+<span class="material-symbols-outlined text-blue-500 text-sm">sms</span>
+</div>
+<span class="font-medium">رسائل SMS</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only ios-toggle" type="checkbox"/>
+<div class="toggle-bg w-[51px] h-[31px] bg-gray-200 rounded-full transition-colors duration-200 ease-in-out">
+<div class="toggle-dot absolute top-[2px] right-[2px] bg-white w-[27px] h-[27px] rounded-full shadow transition-transform duration-200 ease-in-out"></div>
+</div>
+</label>
+</div>
+<div class="flex items-center justify-between p-4">
+<div class="flex items-center gap-3">
+<div class="p-2 bg-green-50 rounded-lg">
+<span class="material-symbols-outlined text-green-500 text-sm">chat</span>
+</div>
+<span class="font-medium">واتساب</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only ios-toggle" type="checkbox"/>
+<div class="toggle-bg w-[51px] h-[31px] bg-gray-200 rounded-full transition-colors duration-200 ease-in-out">
+<div class="toggle-dot absolute top-[2px] right-[2px] bg-white w-[27px] h-[27px] rounded-full shadow transition-transform duration-200 ease-in-out"></div>
+</div>
+</label>
+</div>
+<div class="flex items-center justify-between p-4">
+<div class="flex items-center gap-3">
+<div class="p-2 bg-purple-50 rounded-lg">
+<span class="material-symbols-outlined text-purple-500 text-sm">notifications</span>
+</div>
+<span class="font-medium">التنبيهات داخل التطبيق</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only ios-toggle" type="checkbox"/>
+<div class="toggle-bg w-[51px] h-[31px] bg-gray-200 rounded-full transition-colors duration-200 ease-in-out">
+<div class="toggle-dot absolute top-[2px] right-[2px] bg-white w-[27px] h-[27px] rounded-full shadow transition-transform duration-200 ease-in-out"></div>
+</div>
+</label>
+</div>
+</div>
+</section>
+<section class="space-y-4">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary">language</span>
+<h2 class="text-lg font-bold text-text-primary">تفضيلات اللغة</h2>
+</div>
+<div class="grid grid-cols-3 gap-3">
+<button class="flex flex-col items-center justify-center p-4 bg-primary text-white rounded-xl shadow-lg shadow-primary/20">
+<span class="font-bold">العربية</span>
+<span class="text-xs opacity-90">Arabic</span>
+</button>
+<button class="flex flex-col items-center justify-center p-4 bg-card-surface text-text-primary rounded-xl card-3d">
+<span class="font-bold">كوردي</span>
+<span class="text-xs text-text-secondary">Kurdish</span>
+</button>
+<button class="flex flex-col items-center justify-center p-4 bg-card-surface text-text-primary rounded-xl card-3d">
+<span class="font-bold">English</span>
+<span class="text-xs text-text-secondary">English</span>
+</button>
+</div>
+</section>
+<section class="space-y-4">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary">light_mode</span>
+<h2 class="text-lg font-bold text-text-primary">سمة التطبيق</h2>
+</div>
+<div class="bg-card-surface card-3d rounded-xl p-1.5 flex gap-1">
+<button class="flex-1 flex items-center justify-center gap-2 py-3 px-4 rounded-lg bg-primary text-white shadow-md">
+<span class="material-symbols-outlined text-[20px] filled">light_mode</span>
+<span class="font-medium">فاتح</span>
+</button>
+<button class="flex-1 flex items-center justify-center gap-2 py-3 px-4 rounded-lg text-text-secondary hover:bg-gray-50">
+<span class="material-symbols-outlined text-[20px]">dark_mode</span>
+<span class="font-medium">داكن</span>
+</button>
+</div>
+</section>
+<section class="space-y-4">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary">translate</span>
+<h2 class="text-lg font-bold text-text-primary">إدارة ترجمة النصوص</h2>
+</div>
+<div class="bg-card-surface card-3d rounded-xl p-4 space-y-4">
+<div class="flex items-center justify-between">
+<div>
+<p class="font-medium text-text-primary">الترجمة التلقائية</p>
+<p class="text-xs text-text-secondary">ترجمة المحتوى فوراً عند العرض</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only ios-toggle" type="checkbox"/>
+<div class="toggle-bg w-[44px] h-[24px] bg-gray-200 rounded-full transition-colors duration-200 ease-in-out">
+<div class="toggle-dot absolute top-[2px] right-[2px] bg-white w-[20px] h-[20px] rounded-full shadow transition-transform duration-200 ease-in-out"></div>
+</div>
+</label>
+</div>
+<button class="w-full flex items-center justify-between p-3 bg-gray-50 rounded-lg hover:bg-primary/5 transition-colors border border-border-color/50">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">download_for_offline</span>
+<span class="text-sm font-medium text-text-primary">تحميل حزم اللغات للأوفلاين</span>
+</div>
+<span class="material-symbols-outlined text-text-secondary">chevron_left</span>
+</button>
+<button class="w-full flex items-center justify-between p-3 bg-gray-50 rounded-lg hover:bg-primary/5 transition-colors border border-border-color/50">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">history</span>
+<span class="text-sm font-medium text-text-primary">سجل الترجمات</span>
+</div>
+<span class="material-symbols-outlined text-text-secondary">chevron_left</span>
+</button>
+</div>
+</section>
+<div class="pt-4">
+<button class="w-full py-4 bg-primary text-white rounded-xl font-bold text-lg shadow-xl shadow-primary/30 hover:brightness-110 active:scale-95 transition-all">
+                    حفظ التغييرات
+                </button>
+</div>
+</main>
+<nav class="fixed bottom-0 left-0 right-0 max-w-md mx-auto bg-white/90 backdrop-blur-md border-t border-border-color flex justify-around py-3 px-4 shadow-lg">
+<button class="flex flex-col items-center text-text-secondary">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px]">الرئيسية</span>
+</button>
+<button class="flex flex-col items-center text-text-secondary">
+<span class="material-symbols-outlined">analytics</span>
+<span class="text-[10px]">البيانات</span>
+</button>
+<button class="flex flex-col items-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">settings</span>
+<span class="text-[10px] font-bold">الإعدادات</span>
+</button>
+<button class="flex flex-col items-center text-text-secondary">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px]">الملف</span>
+</button>
+</nav>
+</div>
+
+</body></html>

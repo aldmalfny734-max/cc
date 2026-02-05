@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+
+<html class="light" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>إنشاء عقد جديد - إيراك تكنو</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&amp;family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#3c3cf6",
+                        "background-light": "#f5f5f8",
+                        "background-dark": "#101022",
+                    },
+                    fontFamily: {
+                        "display": ["Cairo", "Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.05);
+        }
+        .dark .glass-card {
+            background: rgba(25, 25, 45, 0.8);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .step-active {
+            box-shadow: 0 0 0 4px rgba(60, 60, 246, 0.1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#1a1a1a] dark:text-gray-100 min-h-screen pb-10">
+<!-- Top Navigation Bar -->
+<div class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-4 py-4 flex items-center justify-between border-b border-gray-200 dark:border-gray-800">
+<a href="index.html" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined text-gray-700 dark:text-gray-300">arrow_forward</span>
+</a>
+<h1 class="text-lg font-bold">إنشاء عقد جديد</h1>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined text-gray-700 dark:text-gray-300">more_vert</span>
+</button>
+</div>
+<!-- Stepper Indicator -->
+<div class="px-6 py-6">
+<div class="flex items-center justify-between relative">
+<div class="absolute top-1/2 left-0 right-0 h-0.5 bg-gray-200 dark:bg-gray-800 -translate-y-1/2 z-0"></div>
+<div class="relative z-10 w-8 h-8 rounded-full bg-primary flex items-center justify-center text-white text-sm font-bold">1</div>
+<div class="relative z-10 w-8 h-8 rounded-full bg-primary flex items-center justify-center text-white text-sm font-bold step-active">2</div>
+<div class="relative z-10 w-8 h-8 rounded-full bg-gray-200 dark:bg-gray-800 text-gray-400 flex items-center justify-center text-sm font-bold">3</div>
+<div class="relative z-10 w-8 h-8 rounded-full bg-gray-200 dark:bg-gray-800 text-gray-400 flex items-center justify-center text-sm font-bold">4</div>
+</div>
+<div class="flex justify-between mt-2 text-[10px] font-bold text-gray-500 uppercase tracking-wider">
+<span>المنتج</span>
+<span>السعر</span>
+<span>الجدولة</span>
+<span>البدء</span>
+</div>
+</div>
+<main class="px-4 space-y-6">
+<!-- Section 1: Product Selection (Visual Preview) -->
+<section class="glass-card rounded-xl p-4 transition-transform hover:scale-[1.01]">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">smartphone</span>
+</div>
+<div>
+<h3 class="font-bold text-sm">1. اختيار المنتج</h3>
+<p class="text-xs text-gray-500">تم اختيار: iPhone 15 Pro Max</p>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-gray-50 dark:bg-gray-900/50 p-3 rounded-lg border border-gray-100 dark:border-gray-800">
+<img alt="Product" class="w-16 h-16 object-cover rounded-md" data-alt="Modern high-end smartphone on clean background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzkbFncFa_dgECNKBIBGS8MkZRC6490hZ044oHO27Lpr76S6v8WK4XYdtS4noXOps9vMY0ghV25A85z9DADWi01pnKji_I8WVXHK2yIlY0ZUDDU5eQ-D-cGe4Tj8aXAPwSFU7Glea5tNSyYg-80s7roWdlpuapko-KKEAWnwpyIdGJUIs_BEVFvSIOYqmUCroS2sx-F2xJ4miuQepJI1lX-ckev8nx_SW97KeuT8g4GxaYAwbz81jHQlRQ59ajarOCqubfK0HiaTw"/>
+<div class="flex-1">
+<p class="font-bold text-sm">iPhone 15 Pro Max - 256GB</p>
+<p class="text-xs text-primary font-bold">1,250 USD</p>
+</div>
+<button class="text-primary text-xs font-bold px-3 py-1 bg-primary/10 rounded-full">تغيير</button>
+</div>
+</section>
+<!-- Section 2: Pricing & Down Payment -->
+<section class="glass-card rounded-xl p-4 transition-transform hover:scale-[1.01]">
+<div class="flex items-center gap-3 mb-6">
+<div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">payments</span>
+</div>
+<div>
+<h3 class="font-bold text-sm">2. السعر والأسعار</h3>
+<p class="text-xs text-gray-500">تحديد سعر البيع والمقدم</p>
+</div>
+</div>
+<div class="grid grid-cols-1 gap-4">
+<div class="space-y-2">
+<label class="text-xs font-bold text-gray-500 mr-1">سعر البيع الإجمالي</label>
+<div class="relative">
+<input class="w-full bg-gray-50 dark:bg-gray-900/50 border-gray-200 dark:border-gray-800 rounded-lg h-12 pr-4 pl-12 font-bold text-lg focus:ring-primary focus:border-primary" type="text" value="1,450"/>
+<span class="absolute left-4 top-1/2 -translate-y-1/2 text-sm font-bold text-gray-400">USD</span>
+</div>
+<p class="text-[10px] text-gray-400 text-left">~ 1,885,000 IQD</p>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold text-gray-500 mr-1">مبلغ المقدم (الدفعة الأولى)</label>
+<div class="relative">
+<input class="w-full bg-gray-50 dark:bg-gray-900/50 border-gray-200 dark:border-gray-800 rounded-lg h-12 pr-4 pl-12 font-bold text-lg focus:ring-primary focus:border-primary" placeholder="أدخل مبلغ المقدم..." type="text"/>
+<span class="absolute left-4 top-1/2 -translate-y-1/2 text-sm font-bold text-gray-400">USD</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Duration & Interest -->
+<section class="glass-card rounded-xl p-4 transition-transform hover:scale-[1.01]">
+<div class="flex items-center gap-3 mb-6">
+<div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">event_repeat</span>
+</div>
+<div>
+<h3 class="font-bold text-sm">3. المدة والفوائد</h3>
+<p class="text-xs text-gray-500">تخصيص فترة التقسيط</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-2">
+<label class="text-xs font-bold text-gray-500 mr-1">عدد الأشهر</label>
+<select class="w-full bg-gray-50 dark:bg-gray-900/50 border-gray-200 dark:border-gray-800 rounded-lg h-12 pr-4 focus:ring-primary focus:border-primary font-bold">
+<option>6 أشهر</option>
+<option selected="">12 شهر</option>
+<option>18 شهر</option>
+<option>24 شهر</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold text-gray-500 mr-1">نسبة الفائدة %</label>
+<input class="w-full bg-gray-50 dark:bg-gray-900/50 border-gray-200 dark:border-gray-800 rounded-lg h-12 pr-4 focus:ring-primary focus:border-primary font-bold" type="number" value="10"/>
+</div>
+</div>
+<div class="mt-6 space-y-2">
+<label class="text-xs font-bold text-gray-500 mr-1">تاريخ أول قسط</label>
+<div class="relative">
+<input class="w-full bg-gray-50 dark:bg-gray-900/50 border-gray-200 dark:border-gray-800 rounded-lg h-12 pr-4 pl-10 focus:ring-primary focus:border-primary font-bold" type="date" value="2024-05-01"/>
+<span class="absolute left-4 top-1/2 -translate-y-1/2 material-symbols-outlined text-gray-400">calendar_today</span>
+</div>
+</div>
+</section>
+<!-- Schedule Generation CTA -->
+<button class="w-full bg-primary text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/30 flex items-center justify-center gap-2 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">calculate</span>
+            توليد جدول الأقساط
+        </button>
+<!-- Schedule Preview Card -->
+<div class="glass-card rounded-xl overflow-hidden">
+<div class="p-4 border-b border-gray-100 dark:border-gray-800 flex justify-between items-center bg-primary/5">
+<span class="font-bold text-sm">معاينة الأقساط الشهرية</span>
+<span class="bg-primary text-white text-[10px] px-2 py-1 rounded-full">12 دفعة</span>
+</div>
+<div class="divide-y divide-gray-100 dark:divide-gray-800">
+<div class="p-4 flex justify-between items-center">
+<div>
+<p class="text-xs text-gray-500">القسط الشهري</p>
+<p class="font-bold text-lg">120.83 USD</p>
+</div>
+<div class="text-left">
+<p class="text-xs text-gray-500 text-left">الإجمالي المتبقي</p>
+<p class="font-bold text-lg text-primary">1,450.00 USD</p>
+</div>
+</div>
+<!-- Sample Installment Rows -->
+<div class="p-3 bg-gray-50 dark:bg-gray-900/30 flex justify-between items-center text-xs">
+<span class="text-gray-500">1. القسط الأول (2024/05/01)</span>
+<span class="font-bold">120.83 USD</span>
+</div>
+<div class="p-3 flex justify-between items-center text-xs">
+<span class="text-gray-500">2. القسط الثاني (2024/06/01)</span>
+<span class="font-bold">120.83 USD</span>
+</div>
+<div class="p-3 bg-gray-50 dark:bg-gray-900/30 flex justify-between items-center text-xs">
+<span class="text-gray-500">3. القسط الثالث (2024/07/01)</span>
+<span class="font-bold">120.83 USD</span>
+</div>
+</div>
+<button class="w-full py-3 text-primary font-bold text-xs bg-primary/5 hover:bg-primary/10 transition-colors">
+                عرض الجدول الكامل
+            </button>
+</div>
+<!-- Action Buttons -->
+<div class="flex gap-4 pt-4">
+<button class="flex-1 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 text-gray-700 dark:text-gray-300 font-bold py-4 rounded-xl active:scale-95 transition-transform">
+                حفظ كمسودة
+            </button>
+<button class="flex-1 bg-green-600 text-white font-bold py-4 rounded-xl shadow-lg shadow-green-600/20 active:scale-95 transition-transform">
+                تأكيد وإنشاء العقد
+            </button>
+</div>
+</main>
+<!-- Bottom Tab Bar Placeholder (iOS Style) -->
+<div class="fixed bottom-0 left-0 right-0 h-20 bg-white/90 dark:bg-background-dark/90 backdrop-blur-lg border-t border-gray-100 dark:border-gray-800 flex items-center justify-around px-6 z-50">
+<div class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="text-[10px] font-bold">عقد جديد</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-gray-400">
+<span class="material-symbols-outlined">description</span>
+<span class="text-[10px] font-bold">العقود</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-gray-400">
+<span class="material-symbols-outlined">group</span>
+<span class="text-[10px] font-bold">العملاء</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-gray-400">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-[10px] font-bold">الإعدادات</span>
+</div>
+</div>
+</body></html>

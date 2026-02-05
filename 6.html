@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+
+<html class="light" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Iraq Techno - تسجيل الدخول</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&amp;family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#3c3cf6",
+                        "background-light": "#f5f5f8",
+                        "background-dark": "#101022",
+                    },
+                    fontFamily: {
+                        "display": ["Cairo", "Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+        .ios-shadow {
+            box-shadow: 0 10px 25px -5px rgba(60, 60, 246, 0.1), 0 8px 10px -6px rgba(60, 60, 246, 0.1);
+        }
+        .card-3d {
+            transform: perspective(1000px) rotateX(2deg);
+            transition: transform 0.3s ease;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen flex flex-col items-center justify-center p-4">
+<div class="w-full max-w-[420px] bg-white dark:bg-[#1a1a2e] rounded-xl ios-shadow card-3d overflow-hidden border border-white/20">
+<div class="pt-10 pb-6 flex flex-col items-center">
+<div class="w-20 h-20 bg-primary rounded-xl flex items-center justify-center shadow-lg mb-4">
+<span class="material-symbols-outlined text-white text-5xl">devices</span>
+</div>
+<h1 class="text-2xl font-bold text-gray-900 dark:text-white">Iraq Techno</h1>
+<p class="text-gray-500 dark:text-gray-400 text-sm mt-1">نظام إدارة مبيعات الأقساط الذكي</p>
+</div>
+<div class="px-6 pb-8">
+<div class="space-y-4">
+<div>
+<label class="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2 mr-1">
+                        البريد الإلكتروني أو رقم الهاتف
+                    </label>
+<div class="relative">
+<input class="w-full h-14 bg-gray-50 dark:bg-gray-800 border-none rounded-xl px-4 text-gray-900 dark:text-white focus:ring-2 focus:ring-primary/50 transition-all placeholder:text-gray-400" placeholder="example@mail.com" type="text"/>
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-gray-400">person</span>
+</div>
+</div>
+<div>
+<label class="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2 mr-1">
+                        كلمة المرور
+                    </label>
+<div class="relative">
+<input class="w-full h-14 bg-gray-50 dark:bg-gray-800 border-none rounded-xl px-4 text-gray-900 dark:text-white focus:ring-2 focus:ring-primary/50 transition-all placeholder:text-gray-400" placeholder="••••••••" type="password"/>
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-gray-400">visibility</span>
+</div>
+</div>
+<div class="flex justify-end">
+<a class="text-sm font-semibold text-primary hover:underline" href="#">نسيت كلمة المرور؟</a>
+</div>
+<button onclick="login()" class="w-full h-14 bg-primary hover:bg-primary/90 text-white font-bold rounded-xl shadow-lg shadow-primary/30 transition-all transform active:scale-95 flex items-center justify-center gap-2 mt-2">
+                    تسجيل الدخول
+                    <span class="material-symbols-outlined">login</span>
+</button>
+<script>
+function login() {
+    const password = document.querySelector('input[type="password"]').value;
+    if (password === '002200') {
+        window.location.href = 'index.html';
+    } else {
+        alert('كلمة المرور غير صحيحة');
+    }
+}
+</script>
+</div>
+</div>
+<div class="px-6 py-6 bg-gray-50 dark:bg-gray-800/50 flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<span class="text-xs font-bold text-gray-400 uppercase tracking-wider">اللغة / Language</span>
+<div class="flex bg-white dark:bg-gray-700 rounded-lg p-1 border border-gray-200 dark:border-gray-600">
+<button class="px-3 py-1 text-xs font-bold bg-primary text-white rounded-md">عربي</button>
+<button class="px-3 py-1 text-xs font-bold text-gray-600 dark:text-gray-300">English</button>
+<button class="px-3 py-1 text-xs font-bold text-gray-600 dark:text-gray-300">Kurdî</button>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-xs font-bold text-gray-400 uppercase tracking-wider">العملة / Currency</span>
+<div class="flex bg-white dark:bg-gray-700 rounded-lg p-1 border border-gray-200 dark:border-gray-600">
+<button class="px-4 py-1 text-xs font-bold bg-primary/10 text-primary border border-primary/20 rounded-md">IQD</button>
+<button class="px-4 py-1 text-xs font-bold text-gray-400">USD</button>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-8 text-center text-gray-500 text-xs">
+        © 2024 Iraq Techno Solutions. All rights reserved.
+    </div>
+<div class="fixed top-4 left-4">
+<button class="w-10 h-10 rounded-full bg-white dark:bg-gray-800 shadow-md flex items-center justify-center text-gray-600 dark:text-gray-300">
+<span class="material-symbols-outlined">dark_mode</span>
+</button>
+</div>
+</body></html>

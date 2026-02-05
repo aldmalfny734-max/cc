@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+
+<html class="light" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Iraq Techno - لوحة التحكم</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#3c3cf6",
+                        "background-light": "#f5f5f8",
+                        "background-dark": "#101022",
+                        "success": "#22c55e",
+                        "warning": "#eab308",
+                        "info": "#3b82f6",
+                        "danger": "#3b82f6", // Using blue variant as requested for overdue
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Noto Sans Arabic"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', 'Noto Sans Arabic', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#0d0d1c] dark:text-white font-display">
+<div class="relative flex h-screen w-full flex-col overflow-hidden max-w-[430px] mx-auto bg-background-light dark:bg-background-dark shadow-2xl">
+<!-- Top Bar -->
+<header class="flex flex-col bg-white dark:bg-[#1a1a2e] px-4 pt-4 pb-2 border-b border-gray-100 dark:border-gray-800">
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-primary flex items-center justify-center text-white overflow-hidden shadow-sm">
+<img class="w-full h-full object-cover" data-alt="User profile avatar of the manager" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATfsx5jKsFfnNsnx6U5Q1q-iquWO3FrzZ57VuGXdY5yPuuHQ3rCIiq33kXklOWSD_7BzRmm6iS53Hzb5h7qJE7amibJKrPdBfxTPUEhQzYKLeJoELR2o5DouGLyDOqMYn_I2LoGtI4JFaXOkK4xy97HYfwURR8d-KQx4mICgtlHsxfe79HMx0RXwMBF2LxoUrPu-rpNF-cVwJtHVJCrnHvfH9MK7kkxuEQwvMsoui91W3XdL4pXLoVaaYq3Y099OkeBa_BWYDJwv0"/>
+</div>
+<div>
+<h1 class="text-sm font-bold leading-tight">عراق تكنو</h1>
+<p class="text-xs text-gray-500 dark:text-gray-400">أهلاً بك، مدير المبيعات</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-200">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</div>
+<!-- Search Bar -->
+<div class="relative w-full">
+<label class="flex items-center w-full h-11 bg-gray-100 dark:bg-gray-800 rounded-xl px-4 gap-3">
+<span class="material-symbols-outlined text-gray-500 text-xl">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-full placeholder:text-gray-500 dark:text-white" placeholder="بحث عن عقد، عميل، أو جهاز" type="text"/>
+</label>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 overflow-y-auto pb-24">
+<!-- Action Button -->
+<div class="px-4 py-5">
+<a href="1.html" class="w-full bg-primary text-white py-4 rounded-xl font-bold flex items-center justify-center gap-2 shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined">add_circle</span>
+<span>إنشاء عقد تقسيط جديد</span>
+</a>
+</div>
+<!-- Stats Grid -->
+<div class="grid grid-cols-2 gap-3 px-4 mb-6">
+<!-- Today's Profits -->
+<div class="bg-gradient-to-br from-success/90 to-success p-4 rounded-xl text-white shadow-lg relative overflow-hidden group">
+<div class="absolute -right-2 -bottom-2 opacity-20 transform group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined !text-6xl">payments</span>
+</div>
+<p class="text-xs font-medium mb-1 opacity-90">أرباح اليوم</p>
+<p class="text-lg font-bold">250,000</p>
+<p class="text-[10px] mt-2 bg-white/20 inline-block px-2 py-0.5 rounded-full">د.ع</p>
+</div>
+<!-- Today's Due Payments -->
+<div class="bg-gradient-to-br from-info/90 to-info p-4 rounded-xl text-white shadow-lg relative overflow-hidden group">
+<div class="absolute -right-2 -bottom-2 opacity-20 transform group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined !text-6xl">event_repeat</span>
+</div>
+<p class="text-xs font-medium mb-1 opacity-90">أقساط مستحقة</p>
+<p class="text-lg font-bold">12</p>
+<p class="text-[10px] mt-2 bg-white/20 inline-block px-2 py-0.5 rounded-full">دفعة اليوم</p>
+</div>
+<!-- Total Active Loans -->
+<div class="bg-gradient-to-br from-warning/90 to-warning p-4 rounded-xl text-white shadow-lg relative overflow-hidden group">
+<div class="absolute -right-2 -bottom-2 opacity-20 transform group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined !text-6xl">account_balance_wallet</span>
+</div>
+<p class="text-xs font-medium mb-1 opacity-90">القروض النشطة</p>
+<p class="text-lg font-bold">1,420,000</p>
+<p class="text-[10px] mt-2 bg-white/20 inline-block px-2 py-0.5 rounded-full">د.ع</p>
+</div>
+<!-- Overdue Payments -->
+<div class="bg-gradient-to-br from-blue-700/90 to-blue-800 p-4 rounded-xl text-white shadow-lg relative overflow-hidden group">
+<div class="absolute -right-2 -bottom-2 opacity-20 transform group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined !text-6xl">error</span>
+</div>
+<p class="text-xs font-medium mb-1 opacity-90">أقساط متأخرة</p>
+<p class="text-lg font-bold">8</p>
+<p class="text-[10px] mt-2 bg-white/20 inline-block px-2 py-0.5 rounded-full">تنبيه حرج</p>
+</div>
+</div>
+<!-- Recent Activity Section -->
+<div class="px-4 pb-4">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-lg font-bold">النشاطات الأخيرة</h2>
+<button class="text-primary text-sm font-medium">عرض الكل</button>
+</div>
+<div class="space-y-3">
+<!-- Activity Item 1 -->
+<div class="flex items-center gap-4 bg-white dark:bg-[#1a1a2e] p-3 rounded-xl border border-gray-100 dark:border-gray-800">
+<div class="size-12 rounded-lg bg-green-100 dark:bg-green-900/30 flex items-center justify-center text-green-600">
+<span class="material-symbols-outlined">receipt_long</span>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold">عقد جديد - آيفون 15 برو</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">العميل: علي كريم • منذ 15 دقيقة</p>
+</div>
+<div class="text-left">
+<p class="text-sm font-bold">1,250,000</p>
+<p class="text-[10px] text-gray-400">د.ع</p>
+</div>
+</div>
+<!-- Activity Item 2 -->
+<div class="flex items-center gap-4 bg-white dark:bg-[#1a1a2e] p-3 rounded-xl border border-gray-100 dark:border-gray-800">
+<div class="size-12 rounded-lg bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center text-blue-600">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold">تحصيل قسط</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">العميل: سارة محمد • منذ ساعة</p>
+</div>
+<div class="text-left">
+<p class="text-sm font-bold text-success">125,000</p>
+<p class="text-[10px] text-gray-400">د.ع</p>
+</div>
+</div>
+<!-- Activity Item 3 -->
+<div class="flex items-center gap-4 bg-white dark:bg-[#1a1a2e] p-3 rounded-xl border border-gray-100 dark:border-gray-800">
+<div class="size-12 rounded-lg bg-yellow-100 dark:bg-yellow-900/30 flex items-center justify-center text-yellow-600">
+<span class="material-symbols-outlined">person_add</span>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold">عميل جديد</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">محمد جاسم • منذ 3 ساعات</p>
+</div>
+<div class="text-left">
+<span class="material-symbols-outlined text-gray-400">chevron_left</span>
+</div>
+</div>
+<!-- Activity Item 4 -->
+<div class="flex items-center gap-4 bg-white dark:bg-[#1a1a2e] p-3 rounded-xl border border-gray-100 dark:border-gray-800">
+<div class="size-12 rounded-lg bg-red-100 dark:bg-red-900/30 flex items-center justify-center text-red-600">
+<span class="material-symbols-outlined">warning</span>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold">تأخر في السداد</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">عمر هادي • منذ 5 ساعات</p>
+</div>
+<div class="text-left">
+<span class="text-xs font-bold text-red-500">متأخر</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="absolute bottom-0 left-0 right-0 bg-white/80 dark:bg-[#1a1a2e]/80 backdrop-blur-md border-t border-gray-100 dark:border-gray-800 px-2 py-2 pb-6 flex items-center justify-around">
+<a class="flex flex-col items-center gap-1 text-primary" href="index.html">
+<span class="material-symbols-outlined !text-[26px]">grid_view</span>
+<span class="text-[10px] font-bold">الرئيسية</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500" href="1.html">
+<span class="material-symbols-outlined !text-[26px]">point_of_sale</span>
+<span class="text-[10px] font-medium">المبيعات</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500" href="3.html">
+<span class="material-symbols-outlined !text-[26px]">description</span>
+<span class="text-[10px] font-medium">العقود</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500" href="5.html">
+<span class="material-symbols-outlined !text-[26px]">group</span>
+<span class="text-[10px] font-medium">العملاء</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500" href="11.html">
+<span class="material-symbols-outlined !text-[26px]">more_horiz</span>
+<span class="text-[10px] font-medium">المزيد</span>
+</a>
+</nav>
+</div>
+</body></html>
